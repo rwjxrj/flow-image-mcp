@@ -33,6 +33,18 @@ A lightweight local MCP server for **Google Flow** image generation (`Nano Banan
 
 ## Quick Start
 
+### One-Prompt Setup for AI Agents
+
+Paste this prompt into Claude Code, Codex, Cursor, OpenCode, or T3 Code / Antigravity to let your agent install and configure it automatically:
+
+```text
+Please read https://github.com/rwjxrj/flow-image-mcp and install this MCP server for me:
+1. Check that Node.js >= 22 and Google Chrome are installed on this machine.
+2. Add the MCP server `"flow-image"` running `npx -y @rwjxrj/flow-image-mcp` to my current MCP client config (or Magpie Library → MCP Servers if I am using Magpie).
+3. If `~/.flow-image-mcp/chrome-profile` does not exist yet, open Chrome once with `FLOW_IMAGE_HEADLESS=0` (or clone and run `npm run login`) so I can sign in to Google Flow, then wait for me to confirm.
+4. Verify the setup by calling `flow_image_status(detailed=true)` and report the available models and remaining credits.
+```
+
 ### Use via `npx` (Recommended for Magpie Library / Any MCP Client)
 
 In Magpie (**Library → MCP Servers**), simply add the command:

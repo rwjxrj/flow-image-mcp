@@ -33,6 +33,18 @@
 
 ## 快速上手
 
+### 让 AI Agent 一键帮你安装（推荐）
+
+直接把下面这段提示词发给 Claude Code、Codex、Cursor、OpenCode 或 T3 Code / Antigravity，让 Agent 自动完成部署与体检：
+
+```text
+请你参考 https://github.com/rwjxrj/flow-image-mcp 的说明，帮我安装并配置这个 MCP 服务：
+1. 检查本机是否已安装 Node.js >= 22 与 Google Chrome；
+2. 将名为 `flow-image` 的 MCP 服务（启动命令为 `npx -y @rwjxrj/flow-image-mcp`）添加到我当前使用的 MCP 客户端配置中（如果使用 Magpie，则添加到「资源库 → MCP 服务器」）；
+3. 检查 `~/.flow-image-mcp/chrome-profile` 是否已有登录态；如果尚未登录，请以 `FLOW_IMAGE_HEADLESS=0` 启动或引导我运行一次 `npm run login` 打开窗口完成 Google Flow 登录；
+4. 安装完成后调用 `flow_image_status(detailed=true)` 验证连接、当前可用模型与剩余积分。
+```
+
 ### 通过 `npx` 一行接入（推荐用于 Magpie 资源库或任意 MCP 客户端）
 
 在 **Magpie → 资源库 → MCP 服务器** 中直接添加命令：
