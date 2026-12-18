@@ -1,0 +1,53 @@
+{
+  "name": "@rwjxrj/flow-image-mcp",
+  "version": "0.1.0",
+  "description": "Lightweight local MCP server for Google Flow image generation via dedicated Chrome CDP",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "flow-image-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "start": "node dist/index.js",
+    "login": "node dist/login.js",
+    "test": "tsc && node --test \"test/*.test.mjs\""
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "google-flow",
+    "image-generation",
+    "nano-banana",
+    "playwright"
+  ],
+  "author": "rwjxrj",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rwjxrj/flow-image-mcp.git"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "playwright-core": "^1.63.0",
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.2",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
